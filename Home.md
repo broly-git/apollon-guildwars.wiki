@@ -1,5 +1,20 @@
 Bienvenu sur le WIKI de l'application "Apollon GuildWars2"
 
 Les fonctionnalités de l’application : 
+- Afficher la position de l'utilisateur.
+- Afficher la liste des différentes cartes du jeux-vidéo massivement multijoueur en ligne de type jeu de rôle.
+- Afficher les informations concernant la batterie.
+- Afficher la listes des développeurs.
+
+<b>La position de l'utilisateur (via l'onglet "Ma position"):</b>
+Cette fonctionnalité se caractérise par la vue d'une image aléatoire au lancement de l'application.
+un bouton "Voir ma position" permet d'afficher la position actuelle de l'utilisateur sur une carte de Google Maps.
+
+La liste des cartes du jeu Guild Wars 2 (via l'onglet "Guild War":
+dans l'onglet chaque "cards" permet de donner les informations relatif aux cartes du jeu comme le noms de la carte, le noms de la région dont elle est issue et l'échelle de niveau accepté de cette dernière.
+
+L
+
+
 
 
