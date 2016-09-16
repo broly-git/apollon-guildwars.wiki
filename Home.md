@@ -21,7 +21,15 @@ un bouton "Voir ma position" permet d'afficher la position actuelle de l'utilisa
 
 dans l'onglet chaque "cards" permet de donner les informations relatif aux cartes du jeu comme le noms de la carte, le noms de la région dont elle est issue et l'échelle de niveau accepté de cette dernière.
 
-L
+<b><u>Les informations de batterie(via l'onglet "Paramètre")</u></b>
+
+l'utilisateur pourras retoruver les informations relative à la batterie.
+
+<b><u>les informations relatif au développeur</u></b>:
+
+Ici, l'utilisateur pourra retrouver ici la liste des développeur qui créer l’application. Et aussi les informations relatif à l'application.
+
+
 
 
 
