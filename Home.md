@@ -17,7 +17,7 @@ Bienvenu sur le WIKI de l'application "Apollon GuildWars2"
 Cette fonctionnalité se caractérise par la vue d'une image aléatoire au lancement de l'application.
 un bouton "Voir ma position" permet d'afficher la position actuelle de l'utilisateur sur une carte de Google Maps.
 
-<b>La liste des cartes du jeu Guild Wars 2 (via l'onglet "Guild War":<b>
+<b><u>La liste des cartes du jeu Guild Wars 2 (via l'onglet "Guild War":</u><b>
 
 dans l'onglet chaque "cards" permet de donner les informations relatif aux cartes du jeu comme le noms de la carte, le noms de la région dont elle est issue et l'échelle de niveau accepté de cette dernière.
 
