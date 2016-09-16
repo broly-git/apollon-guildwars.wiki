@@ -6,7 +6,7 @@ Les fonctionnalités de l’application :
 - Afficher les informations concernant la batterie.
 - Afficher la listes des développeurs.
 
-<b>La position de l'utilisateur (via l'onglet "Ma position"):</b>
+<b>La position de l'utilisateur (via l'onglet "Ma position"):</b></br>
 Cette fonctionnalité se caractérise par la vue d'une image aléatoire au lancement de l'application.
 un bouton "Voir ma position" permet d'afficher la position actuelle de l'utilisateur sur une carte de Google Maps.
 
